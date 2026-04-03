@@ -1,0 +1,13 @@
+{
+  "name": "Scientific Calculator",
+  "short_name": "SciCalc",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#00ff88",
+  "icons": [{
+    "src": "https://cdn-icons-png.flaticon.com/512/564/564429.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }]
+}
